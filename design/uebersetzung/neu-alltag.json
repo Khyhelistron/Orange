@@ -1,0 +1,5 @@
+{
+ "away_days": ["Seit dem {at}: {w} {w:Sieg|Siege}, {l} {l:Niederlage|Niederlagen}", "Since {at}: {w} {w:win|wins}, {l} {l:defeat|defeats}", "Depuis le {at} : {w} {w:victoire|victoires}, {l} {l:défaite|défaites}", "Desde el {at}: {w} {w:victoria|victorias}, {l} {l:derrota|derrotas}", "Dal {at}: {w} {w:vittoria|vittorie}, {l} {l:sconfitta|sconfitte}", "Desde {at}: {w} {w:vitória|vitórias}, {l} {l:derrota|derrotas}", "С {at}: побед {w}, поражений {l}", "自{at}起：{w} 胜 {l} 负"],
+ "page_bad": ["Diese Seite lässt sich gerade nicht zeigen.", "This page cannot be shown right now.", "Cette page ne peut pas s’afficher pour le moment.", "Esta página no se puede mostrar ahora.", "Al momento questa pagina non si può mostrare.", "Não é possível mostrar esta página agora.", "Эту страницу сейчас нельзя показать.", "暂时无法显示此页面。"],
+ "same_phone": ["Auf diesem Gerät spielt schon {n}.", "{n} is already playing on this device.", "{n} joue déjà sur cet appareil.", "{n} ya juega en este dispositivo.", "{n} sta già giocando su questo dispositivo.", "{n} já está jogando neste aparelho.", "На этом устройстве уже играет {n}.", "{n} 已在此设备上运行。"]
+}

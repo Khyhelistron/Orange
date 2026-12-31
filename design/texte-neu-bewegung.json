@@ -1,0 +1,14 @@
+{
+ "play_on": [
+  "Doch weiterspielen",
+  "Keep playing"
+ ],
+ "no_picture": [
+  "Kein Bild seit {s} s",
+  "No picture for {s} s"
+ ],
+ "give_up": [
+  "Match aufgeben?",
+  "Give up the match?"
+ ]
+}

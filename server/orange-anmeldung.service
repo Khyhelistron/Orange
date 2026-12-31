@@ -1,0 +1,49 @@
+[Unit]
+Description=Orange Anmeldedienst
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+User=orange-anmeldung
+Group=orange-anmeldung
+EnvironmentFile=/etc/orange-anmeldung/einstellungen
+# Große Stücke gibt Python so sofort an das System zurück, statt sie je Faden zu behalten.
+Environment=MALLOC_ARENA_MAX=2 MALLOC_MMAP_THRESHOLD_=131072
+ExecStart=/usr/bin/python3 /opt/orange-anmeldung/dienst.py --port ${PORT}
+Restart=always
+RestartSec=5
+
+# Schreiben darf der Dienst nur hier. Nach außen fragt er nur Discord (HTTPS, dazu DNS), wenn das
+# eingerichtet ist; discord.json in /etc/orange-anmeldung liest er, ändern kann er sie nicht.
+StateDirectory=orange-anmeldung
+StateDirectoryMode=0700
+UMask=0077
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+
+NoNewPrivileges=yes
+CapabilityBoundingSet=
+RestrictAddressFamilies=AF_INET AF_UNIX
+RestrictNamespaces=yes
+RestrictRealtime=yes
+RestrictSUIDSGID=yes
+LockPersonality=yes
+MemoryDenyWriteExecute=yes
+SystemCallArchitectures=native
+SystemCallFilter=@system-service
+SystemCallErrorNumber=EPERM
+ProtectClock=yes
+ProtectControlGroups=yes
+ProtectHostname=yes
+ProtectKernelLogs=yes
+ProtectKernelModules=yes
+ProtectKernelTunables=yes
+ProtectProc=invisible
+
+MemoryMax=300M
+TasksMax=250
+
+[Install]
+WantedBy=multi-user.target

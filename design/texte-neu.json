@@ -1,0 +1,1210 @@
+{
+ "nav_skins": [
+  "Skins",
+  "Skins"
+ ],
+ "sk_edit": [
+  "Anpassen",
+  "Customize"
+ ],
+ "sk_share": [
+  "Teilen",
+  "Share"
+ ],
+ "sk_file": [
+  "Als Datei speichern",
+  "Save as a file"
+ ],
+ "sk_code": [
+  "Code kopieren",
+  "Copy code"
+ ],
+ "sk_copied": [
+  "Code kopiert",
+  "Code copied"
+ ],
+ "sk_code_less": [
+  "Code kopiert, aber ohne eigene Bilder, Töne und Schriften. Die sind nur in der Datei.",
+  "Code copied, but without your own pictures, sounds and fonts. Only the file has them."
+ ],
+ "sk_saved_file": [
+  "Datei gespeichert",
+  "File saved"
+ ],
+ "sk_load": [
+  "Skin laden",
+  "Load a skin"
+ ],
+ "sk_paste": [
+  "Code einfügen",
+  "Paste a code"
+ ],
+ "sk_loaded": [
+  "{n} geladen",
+  "{n} loaded"
+ ],
+ "sk_bad": [
+  "Das ist kein Skin für Orange.",
+  "That is not a skin for Orange."
+ ],
+ "sk_too_big": [
+  "Der Skin ist zu groß. Nimm ein kleineres Bild oder einen kürzeren Ton.",
+  "The skin is too large. Use a smaller picture or a shorter sound."
+ ],
+ "sk_drop": [
+  "Loslassen zum Anziehen",
+  "Drop to wear it"
+ ],
+ "sk_mine": [
+  "Deine Skins",
+  "Your skins"
+ ],
+ "sk_by": [
+  "von {n}",
+  "by {n}"
+ ],
+ "sk_done": [
+  "Fertig",
+  "Done"
+ ],
+ "sk_undo": [
+  "Rückgängig",
+  "Undo"
+ ],
+ "sk_dice": [
+  "Würfeln",
+  "Surprise me"
+ ],
+ "sk_name": [
+  "Name des Skins",
+  "Name of the skin"
+ ],
+ "sk_author": [
+  "Dein Name",
+  "Your name"
+ ],
+ "sk_delete": [
+  "Löschen",
+  "Delete"
+ ],
+ "sk_copy_of": [
+  "{n} von mir",
+  "My {n}"
+ ],
+ "sk_from": [
+  "Übernehmen von",
+  "Take from"
+ ],
+ "sk_from_pick": [
+  "Skin wählen",
+  "Choose a skin"
+ ],
+ "sk_p_color": [
+  "Farben",
+  "Colours"
+ ],
+ "sk_p_back": [
+  "Hintergrund",
+  "Background"
+ ],
+ "sk_p_shape": [
+  "Formen",
+  "Shapes"
+ ],
+ "sk_p_type": [
+  "Schrift",
+  "Font"
+ ],
+ "sk_p_move": [
+  "Bewegung",
+  "Motion"
+ ],
+ "sk_p_sound": [
+  "Töne",
+  "Sounds"
+ ],
+ "sk_p_home": [
+  "Startseite",
+  "Start page"
+ ],
+ "sk_accent": [
+  "Akzent",
+  "Accent"
+ ],
+ "sk_paper": [
+  "Grund",
+  "Ground",
+  "Fond",
+  "Base",
+  "Base",
+  "Base",
+  "Основа",
+  "底色"
+ ],
+ "sk_ink": [
+  "Text",
+  "Text"
+ ],
+ "sk_foe": [
+  "Gegner",
+  "Opponent"
+ ],
+ "sk_elixir": [
+  "Elixier",
+  "Elixir"
+ ],
+ "sk_logo": [
+  "Logo",
+  "Logo"
+ ],
+ "sk_own_color": [
+  "Eigene Farbe",
+  "Custom colour"
+ ],
+ "sk_b_plain": [
+  "Ruhig",
+  "Calm"
+ ],
+ "sk_b_glow": [
+  "Schein",
+  "Glow"
+ ],
+ "sk_b_slice": [
+  "Scheibe",
+  "Slice"
+ ],
+ "sk_b_waves": [
+  "Wellen",
+  "Waves"
+ ],
+ "sk_b_dots": [
+  "Punkte",
+  "Dots"
+ ],
+ "sk_b_lines": [
+  "Streifen",
+  "Stripes"
+ ],
+ "sk_b_grain": [
+  "Papier",
+  "Paper"
+ ],
+ "sk_b_image": [
+  "Eigenes Bild",
+  "Picture",
+  "Ton image",
+  "Tu imagen",
+  "Immagine",
+  "Sua imagem",
+  "Картинка",
+  "自选图片"
+ ],
+ "sk_power": [
+  "Stärke",
+  "Strength"
+ ],
+ "sk_veil": [
+  "Abdeckung",
+  "Cover"
+ ],
+ "sk_blur": [
+  "Unschärfe",
+  "Blur"
+ ],
+ "sk_round": [
+  "Rundung",
+  "Roundness"
+ ],
+ "sk_edge": [
+  "Kanten",
+  "Edges"
+ ],
+ "sk_lift": [
+  "Schatten",
+  "Shadows"
+ ],
+ "sk_weight": [
+  "Schriftstärke",
+  "Font weight",
+  "Graisse",
+  "Grosor",
+  "Spessore",
+  "Espessura",
+  "Жирность",
+  "字重"
+ ],
+ "sk_f_hanken": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_f_segoe": [
+  "Windows",
+  "Windows"
+ ],
+ "sk_f_bahn": [
+  "Technisch",
+  "Technical"
+ ],
+ "sk_f_serif": [
+  "Klassisch",
+  "Classic"
+ ],
+ "sk_f_mono": [
+  "Konsole",
+  "Console"
+ ],
+ "sk_f_round": [
+  "Locker",
+  "Casual"
+ ],
+ "sk_f_own": [
+  "Eigene Schrift",
+  "Your font"
+ ],
+ "sk_page": [
+  "Seitenwechsel",
+  "Changing pages"
+ ],
+ "sk_m_rise": [
+  "Steigen",
+  "Rise"
+ ],
+ "sk_m_slide": [
+  "Gleiten",
+  "Slide"
+ ],
+ "sk_m_zoom": [
+  "Wachsen",
+  "Grow"
+ ],
+ "sk_m_fade": [
+  "Blenden",
+  "Fade"
+ ],
+ "sk_m_none": [
+  "Ohne",
+  "None"
+ ],
+ "sk_pace": [
+  "Tempo",
+  "Speed"
+ ],
+ "sk_win": [
+  "Beim Sieg",
+  "On a win",
+  "À la victoire",
+  "Al ganar",
+  "Alla vittoria",
+  "Na vitória",
+  "При победе",
+  "获胜时"
+ ],
+ "sk_w_roll": [
+  "Scheibe rollt",
+  "Rolling slice"
+ ],
+ "sk_w_burst": [
+  "Stücke fliegen",
+  "Flying pieces"
+ ],
+ "sk_w_juice": [
+  "Saft spritzt",
+  "Splashing juice"
+ ],
+ "sk_w_none": [
+  "Nichts",
+  "Nothing"
+ ],
+ "sk_show": [
+  "Ansehen",
+  "Preview"
+ ],
+ "sk_ground": [
+  "Hintergrund bewegt sich mit",
+  "Background moves along"
+ ],
+ "sk_pack": [
+  "Klangpaket",
+  "Sound pack"
+ ],
+ "sk_s_orange": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_s_wood": [
+  "Holz",
+  "Wood"
+ ],
+ "sk_s_arena": [
+  "Arena",
+  "Arena"
+ ],
+ "sk_s_glass": [
+  "Glas",
+  "Glass"
+ ],
+ "sk_s_chip": [
+  "Spielhalle",
+  "Arcade"
+ ],
+ "sk_s_none": [
+  "Stille",
+  "Silence"
+ ],
+ "sk_own_sound": [
+  "Eigener Ton",
+  "Your own sound"
+ ],
+ "sk_listen": [
+  "Anhören",
+  "Listen"
+ ],
+ "sk_e_open": [
+  "Orange öffnet sich",
+  "Orange opens"
+ ],
+ "sk_e_start": [
+  "Bot startet",
+  "Bot starts"
+ ],
+ "sk_e_stop": [
+  "Bot stoppt",
+  "Bot stops"
+ ],
+ "sk_e_win": [
+  "Sieg",
+  "Win"
+ ],
+ "sk_e_crowns3": [
+  "Sieg mit drei Kronen",
+  "Three-crown win",
+  "Victoire à trois couronnes",
+  "Victoria con tres coronas",
+  "Vittoria con tre corone",
+  "Vitória com três coroas",
+  "Победа: 3 короны",
+  "三冠胜利"
+ ],
+ "sk_e_loss": [
+  "Niederlage",
+  "Defeat"
+ ],
+ "sk_e_draw": [
+  "Unentschieden",
+  "Draw"
+ ],
+ "sk_e_tower": [
+  "Gegnerischer Turm fällt",
+  "Enemy tower falls"
+ ],
+ "sk_e_lost": [
+  "Eigener Turm fällt",
+  "Own tower falls"
+ ],
+ "sk_e_alert": [
+  "Etwas stimmt nicht",
+  "Something is wrong"
+ ],
+ "sk_e_goal": [
+  "Ziel erreicht",
+  "Goal reached"
+ ],
+ "sk_e_tick": [
+  "Knöpfe",
+  "Buttons"
+ ],
+ "sk_big": [
+  "Große Zahl",
+  "Big number"
+ ],
+ "sk_h_balance": [
+  "Bilanz",
+  "Record"
+ ],
+ "sk_h_rate": [
+  "Siegquote",
+  "Win rate"
+ ],
+ "sk_h_streak": [
+  "Serie",
+  "Streak"
+ ],
+ "sk_chart": [
+  "Darstellung",
+  "Drawing"
+ ],
+ "sk_c_line": [
+  "Linie",
+  "Line"
+ ],
+ "sk_c_soft": [
+  "Weiche Linie",
+  "Soft line"
+ ],
+ "sk_c_bars": [
+  "Säulen",
+  "Pillars"
+ ],
+ "sk_c_none": [
+  "Ohne",
+  "None"
+ ],
+ "sk_counts": [
+  "Siege und Niederlagen daneben",
+  "Wins and defeats beside it"
+ ],
+ "sk_turn": [
+  "Von selbst wechseln",
+  "Change by itself"
+ ],
+ "sk_t_off": [
+  "Nie",
+  "Never"
+ ],
+ "sk_t_day": [
+  "Jeden Tag",
+  "Every day"
+ ],
+ "sk_t_start": [
+  "Bei jedem Start",
+  "At every start"
+ ],
+ "sk_bad_file": [
+  "Diese Datei kann Orange nicht lesen.",
+  "Orange cannot read this file."
+ ],
+ "sk_long_sound": [
+  "Der Ton ist länger als acht Sekunden und wurde gekürzt.",
+  "The sound is longer than eight seconds and was cut."
+ ],
+ "sk_match": [
+  "Match",
+  "Match"
+ ],
+ "sk_n_orange": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_n_blood": [
+  "Blutorange",
+  "Blood orange"
+ ],
+ "sk_n_lime": [
+  "Limette",
+  "Lime"
+ ],
+ "sk_n_lemon": [
+  "Zitrone",
+  "Lemon"
+ ],
+ "sk_n_grape": [
+  "Grapefruit",
+  "Grapefruit"
+ ],
+ "sk_n_berga": [
+  "Bergamotte",
+  "Bergamot"
+ ],
+ "sk_n_paper": [
+  "Papier",
+  "Paper"
+ ],
+ "sk_n_night": [
+  "Mitternacht",
+  "Midnight"
+ ],
+ "sk_n_term": [
+  "Konsole",
+  "Console"
+ ],
+ "sk_n_arena": [
+  "Arena",
+  "Arena"
+ ],
+ "sk_n_spritz": [
+  "Spritz",
+  "Spritz"
+ ],
+ "sk_n_ink": [
+  "Schwarzweiß",
+  "Black and white"
+ ],
+ "in_row_win": [
+  "{n:Sieg|Siege} in Folge",
+  "{n:win|wins} in a row"
+ ],
+ "in_row_loss": [
+  "{n:Niederlage|Niederlagen} in Folge",
+  "{n:defeat|defeats} in a row"
+ ],
+ "in_row_draw": [
+  "Unentschieden in Folge",
+  "{n:draw|draws} in a row"
+ ],
+ "tag_fetch": [
+  "Aus dem Spiel holen",
+  "Get it from the game"
+ ],
+ "tag_busy": [
+  "Holt es gerade",
+  "Getting it"
+ ],
+ "away_line": [
+  "Seit {at} Uhr: {w} {w:Sieg|Siege}, {l} {l:Niederlage|Niederlagen}",
+  "Since {at}: {w} {w:win|wins}, {l} {l:defeat|defeats}"
+ ],
+ "look_at": [
+  "Ansehen",
+  "Have a look"
+ ],
+ "pc_off": [
+  "Der PC geht in {s} Sekunden aus.",
+  "The PC turns off in {s} seconds."
+ ],
+ "pc_stay": [
+  "Anlassen",
+  "Keep it on"
+ ],
+ "deck_other": [
+  "Im Spiel ist ein anderes Deck gewählt.",
+  "Another deck is selected in the game."
+ ],
+ "deck_take": [
+  "Richtiges Deck einsetzen",
+  "Use the right deck"
+ ],
+ "balance": [
+  "Bilanz",
+  "Record"
+ ],
+ "res_open": [
+  "Ergebnis unklar",
+  "Result unknown"
+ ],
+ "earlier": [
+  "Frühere Matches",
+  "Earlier matches"
+ ],
+ "later": [
+  "Spätere Matches",
+  "Later matches"
+ ],
+ "first_now": [
+  "Das erste Match läuft gerade",
+  "The first match is on"
+ ],
+ "against": [
+  "gegen {n}",
+  "against {n}"
+ ],
+ "video_save": [
+  "Als Video speichern",
+  "Save as video"
+ ],
+ "video_busy": [
+  "Wird gespeichert",
+  "Saving"
+ ],
+ "video_saved": [
+  "Video gespeichert",
+  "Video saved"
+ ],
+ "su_row": [
+  "Einrichtung prüfen",
+  "Check the setup"
+ ],
+ "su_tr_why": [
+  "Orange legt dafür ein kostenloses Konto bei Supercell an. Es kann nur Spielstände lesen. Abgefragt wird über den Dienst RoyaleAPI.",
+  "For this, Orange creates a free account at Supercell. It can only read game data. Requests go through the RoyaleAPI service."
+ ],
+ "su_private": [
+  "Orange speichert dein Passwort nicht.",
+  "Orange does not store your password."
+ ],
+ "su_bios_why": [
+  "In deinem PC ist die Virtualisierung ausgeschaltet. Ohne sie läuft Android nicht.",
+  "Virtualization is turned off in your PC. Android cannot run without it."
+ ],
+ "su_bios_photo": [
+  "Fotografiere diese Seite, während des Neustarts ist Orange zu.",
+  "Take a photo of this page: Orange is closed during the restart."
+ ],
+ "su_help": [
+  "Ist ein MuMu-Fenster offen? Klicke dort auf „Jetzt installieren“.",
+  "Is a MuMu window open? Click “Install now” there."
+ ],
+ "record_hint": [
+  "Etwa 30 MB je Match",
+  "About 30 MB per match"
+ ],
+ "record": [
+  "Matches aufnehmen",
+  "Record matches"
+ ],
+ "keep": [
+  "Aufnahmen behalten",
+  "Recordings to keep"
+ ],
+ "keep_gb": [
+  "Höchstens belegen",
+  "Use at most"
+ ],
+ "keep_wins": [
+  "Die letzten 50 Siege zusätzlich behalten",
+  "Also keep the last 50 wins"
+ ],
+ "awake": [
+  "PC beim Spielen wach halten",
+  "Keep the PC awake while playing"
+ ],
+ "schedule_hint": [
+  "Der PC muss an sein",
+  "The PC has to be on"
+ ],
+ "long_every": [
+  "Matches bis zur langen Pause",
+  "Matches until the long break"
+ ],
+ "g_results": [
+  "Tagesgrenzen",
+  "Daily limits"
+ ],
+ "lim_daily": [
+  "Matches",
+  "Matches"
+ ],
+ "lim_wins": [
+  "Siege",
+  "Wins"
+ ],
+ "lim_streak": [
+  "Niederlagen in Folge",
+  "Defeats in a row"
+ ],
+ "lim_balance": [
+  "Niederlagen mehr als Siege",
+  "Defeats more than wins"
+ ],
+ "connect": [
+  "Verbinden",
+  "Connect"
+ ],
+ "acc_vm": [
+  "Nummer des MuMu-Fensters",
+  "Number of the MuMu window"
+ ],
+ "acc_key_own": [
+  "Ich habe einen API-Schlüssel",
+  "I have an API key"
+ ],
+ "acc_gone": [
+  "{n} entfernt",
+  "{n} removed"
+ ],
+ "cut": [
+  "Verbindung getrennt",
+  "Disconnected"
+ ],
+ "g_remote": [
+  "Vom Handy steuern",
+  "Control from your phone"
+ ],
+ "tg_on": [
+  "Telegram",
+  "Telegram"
+ ],
+ "dc_on": [
+  "Discord",
+  "Discord"
+ ],
+ "remote_exciting": [
+  "Nur besondere Matches",
+  "Only special matches"
+ ],
+ "to_tray": [
+  "Beim Schließen weiterlaufen",
+  "Keep running when closed"
+ ],
+ "logs": [
+  "Fehlerprotokoll",
+  "Error log"
+ ],
+ "recordings": [
+  "Aufnahmen",
+  "Recordings"
+ ],
+ "intro": [
+  "Vorspann beim Öffnen",
+  "Intro when opening"
+ ],
+ "backup_save": [
+  "Einstellungen sichern",
+  "Back up settings"
+ ],
+ "backup_load": [
+  "Sicherung laden",
+  "Load a backup"
+ ],
+ "save": [
+  "Sichern",
+  "Save"
+ ],
+ "apply": [
+  "Übernehmen",
+  "Apply"
+ ],
+ "cancel": [
+  "Abbrechen",
+  "Cancel"
+ ],
+ "backup_diff": [
+  "Das ändert sich:",
+  "This will change:"
+ ],
+ "backup_same": [
+  "Die Sicherung ist gleich wie jetzt.",
+  "The backup is the same as now."
+ ],
+ "backup_done": [
+  "Sicherung geladen",
+  "Backup loaded"
+ ],
+ "hotkeys": [
+  "Tastenkürzel in ganz Windows",
+  "Shortcuts anywhere in Windows"
+ ],
+ "hk_pause": [
+  "Pause oder weiter",
+  "Pause or resume"
+ ],
+ "hk_stop": [
+  "Nach dem Match stoppen",
+  "Stop after the match"
+ ],
+ "hk_mini": [
+  "Klein oder groß",
+  "Small or large"
+ ],
+ "hk_press": [
+  "Tasten drücken",
+  "Press the keys"
+ ],
+ "hk_bad": [
+  "Benutzt schon ein anderes Programm",
+  "Already used by another program"
+ ],
+ "key_ctrl": [
+  "Strg",
+  "Ctrl"
+ ],
+ "key_shift": [
+  "Umschalt",
+  "Shift"
+ ],
+ "quiet": [
+  "Nachts keine Töne und Meldungen",
+  "No sounds or messages at night"
+ ],
+ "plan_next": [
+  "Nächster Start um {at} Uhr",
+  "Next start at {at}"
+ ],
+ "plan_ok": [
+  "Nächster Start um {at} Uhr, alles bereit",
+  "Next start at {at}, everything is ready"
+ ],
+ "plan_bad": [
+  "Um {at} Uhr kann der Bot nicht starten: {why}",
+  "The bot cannot start at {at}: {why}"
+ ],
+ "plan_check": [
+  "Jetzt prüfen",
+  "Check now"
+ ],
+ "find": [
+  "Suchen",
+  "Search"
+ ],
+ "find_hint": [
+  "Einstellung, Skin, Tag oder Befehl",
+  "Setting, skin, day or command"
+ ],
+ "find_none": [
+  "Nichts gefunden",
+  "Nothing found"
+ ],
+ "pl_title": [
+  "Vorlage",
+  "Preset"
+ ],
+ "pl_easy": [
+  "Locker",
+  "Relaxed"
+ ],
+ "pl_evening": [
+  "Abendrunde",
+  "Evening"
+ ],
+ "pl_night": [
+  "Nachtschicht",
+  "Night shift"
+ ],
+ "pl_safe": [
+  "Trophäen schützen",
+  "Protect trophies"
+ ],
+ "pl_always": [
+  "Rund um die Uhr",
+  "Around the clock"
+ ],
+ "pl_add": [
+  "Eigene",
+  "Custom"
+ ],
+ "pl_name": [
+  "Name oder Code",
+  "Name or code"
+ ],
+ "pl_on": [
+  "{n} eingestellt",
+  "{n} applied"
+ ],
+ "pl_bad": [
+  "Das ist keine Vorlage für Orange.",
+  "This is not a preset for Orange."
+ ],
+ "pl_copy": [
+  "Code kopieren",
+  "Copy code"
+ ],
+ "pl_copied": [
+  "Code kopiert",
+  "Code copied"
+ ],
+ "ac_ready": [
+  "Es fehlt nur noch dein Spieler-Tag.",
+  "Only your player tag is missing."
+ ],
+ "ac_safe": [
+  "Orange denkt sich ein Passwort aus. Es liegt danach in der Anmeldeinformationsverwaltung von Windows.",
+  "Orange makes up a password. It is then kept in the Windows Credential Manager."
+ ],
+ "ac_sent": [
+  "Kopier den Link aus der Mail an {mail} und füg ihn hier ein.",
+  "Copy the link from the mail to {mail} and paste it here."
+ ],
+ "one_win": [
+  "Sieg",
+  "Win"
+ ],
+ "one_loss": [
+  "Niederlage",
+  "Defeat"
+ ],
+ "one_draw": [
+  "Unentschieden",
+  "Draw"
+ ],
+ "sk_c_steps": [
+  "Treppe",
+  "Stairs"
+ ],
+ "sk_c_beads": [
+  "Perlen",
+  "Beads"
+ ],
+ "sk_c_hours": [
+  "Stunden",
+  "Hours"
+ ],
+ "sk_c_clock": [
+  "Uhr",
+  "Clock"
+ ],
+ "sk_c_ring": [
+  "Ring",
+  "Ring"
+ ],
+ "sk_enter": [
+  "Einblenden",
+  "Appearance",
+  "Apparition",
+  "Aparición",
+  "Comparsa",
+  "Entrada",
+  "Появление",
+  "出现方式"
+ ],
+ "sk_i_draw": [
+  "Wird gezeichnet",
+  "Being drawn"
+ ],
+ "sk_i_rise": [
+  "Wächst",
+  "Growing"
+ ],
+ "sk_i_pop": [
+  "Blendet ein",
+  "Fading in"
+ ],
+ "sk_i_none": [
+  "Sofort",
+  "At once"
+ ],
+ "sk_count": [
+  "Zahl ändert sich",
+  "Number changes"
+ ],
+ "sk_n2_roll": [
+  "Walzen",
+  "Reels"
+ ],
+ "sk_n2_up": [
+  "Zählen",
+  "Counting"
+ ],
+ "sk_n2_flip": [
+  "Klappen",
+  "Flaps"
+ ],
+ "sk_n2_fade": [
+  "Blenden",
+  "Fading"
+ ],
+ "sk_n2_none": [
+  "Sofort",
+  "At once"
+ ],
+ "no_bot": [
+  "Orange ist unvollständig. Lade es neu herunter.",
+  "Orange is incomplete. Download it again."
+ ],
+ "lim_low": [
+  "Aufhören unter so vielen Trophäen",
+  "Stop below this many trophies"
+ ],
+ "ph_stopping": [
+  "Stoppt gleich",
+  "Stopping soon"
+ ],
+ "new_version": [
+  "Clash Royale wurde aktualisiert. Vielleicht kommt der Bot damit noch nicht zurecht.",
+  "Clash Royale was updated. The bot may not cope with it yet."
+ ],
+ "bk_lost": [
+  "Die Einstellungen waren beschädigt und sind zurückgesetzt. Deine Matches sind noch da.",
+  "The settings were damaged and have been reset. Your matches are still there."
+ ],
+ "tg_matches": [
+  "Ergebnisse senden",
+  "Send results"
+ ],
+ "season": [
+  "Weihnachtslogo",
+  "Christmas logo"
+ ],
+ "login_broken": [
+  "Anmelden geht mit dieser Version nicht. Frag dort nach, woher du Orange hast.",
+  "You cannot sign in with this version. Ask where you got Orange from."
+ ],
+ "odd": [
+  "Der Bot spielt gerade schlechter als sonst.",
+  "The bot is playing worse than usual."
+ ],
+ "why_ended": [
+  "Der Bot ist abgestürzt, startet neu",
+  "The bot crashed, restarting"
+ ],
+ "why_silent": [
+  "Der Bot reagiert nicht, startet neu",
+  "The bot is not responding, restarting"
+ ],
+ "why_unknown": [
+  "Das Spiel hängt fest, startet neu",
+  "The game is stuck, restarting"
+ ],
+ "su_broken": [
+  "Orange ist unvollständig. Lade es neu herunter.",
+  "Orange is incomplete. Download it again."
+ ],
+ "bad_key": [
+  "Supercell lehnt den Zugang ab. Verbinde die Trophäen neu.",
+  "Supercell refuses access. Connect the trophies again."
+ ],
+ "no_key": [
+  "Verbinde zuerst die Trophäen.",
+  "Connect the trophies first."
+ ],
+ "api_error": [
+  "Supercell antwortet gerade nicht richtig. Versuch es später.",
+  "Supercell is not answering properly right now. Try again later."
+ ],
+ "no_net": [
+  "Supercell ist nicht erreichbar.",
+  "Supercell cannot be reached."
+ ],
+ "no_picture": [
+  "Stand von vor {s} s",
+  "As of {s} s ago"
+ ],
+ "battery": [
+  "Pause bei Akku unter",
+  "Pause when the battery is below"
+ ],
+ "heat": [
+  "Pause bei Temperatur ab",
+  "Pause from a temperature of"
+ ],
+ "login_daily_off": [
+  "Dieser Code gilt gerade nicht.",
+  "This code is not valid right now."
+ ],
+ "login_revoked": [
+  "Dieser Code ist gesperrt.",
+  "This code is blocked."
+ ],
+ "dc_account": [
+  "Name oder Nummer des Kontos, all für alle",
+  "Name or number of the account, all for every one"
+ ],
+ "su_s1": [
+  "MuMu",
+  "MuMu"
+ ],
+ "su_load": [
+  "MuMu wird geladen, darin läuft Clash Royale",
+  "Downloading MuMu, which runs Clash Royale"
+ ],
+ "su_install": [
+  "MuMu wird installiert",
+  "Installing MuMu"
+ ],
+ "su_android": [
+  "MuMu startet",
+  "MuMu is starting"
+ ],
+ "su_no_android": [
+  "MuMu antwortet nicht.",
+  "MuMu does not answer."
+ ],
+ "su_show": [
+  "MuMu zeigen",
+  "Show MuMu"
+ ],
+ "su_follow": [
+  "Folge den Schritten in MuMu",
+  "Follow the steps in MuMu"
+ ],
+ "tag_lobby": [
+  "Öffne im Spiel die Lobby und versuch es noch einmal.",
+  "Open the lobby in the game and try again."
+ ],
+ "power": [
+  "Handy schonen",
+  "Go easy on the phone"
+ ],
+ "su_name": [
+  "Einrichtung",
+  "Setup"
+ ],
+ "dc_step1": [
+  "Öffne Discords Entwicklerseite und klicke auf „New Application“",
+  "Open Discord’s developer page and click “New Application”"
+ ],
+ "dc_step2": [
+  "Klicke links auf „Bot“, dann auf „Reset Token“",
+  "Click “Bot” on the left, then “Reset Token”"
+ ],
+ "pair_tg": [
+  "Scanne den Code mit dem Handy und tippe auf „Starten“",
+  "Scan the code with your phone and tap “Start”"
+ ],
+ "already_running": [
+  "Der Bot läuft schon.",
+  "The bot is already running."
+ ],
+ "start_failed": [
+  "Der Bot ließ sich nicht starten.",
+  "The bot could not be started."
+ ],
+ "no_emulator": [
+  "MuMu oder das Handy ist nicht erreichbar.",
+  "MuMu or the phone cannot be reached."
+ ],
+ "no_account": [
+  "Dieses Konto gibt es nicht.",
+  "There is no such account."
+ ],
+ "not_saved": [
+  "Die Datei konnte nicht gespeichert werden.",
+  "The file could not be saved."
+ ],
+ "bad_tag": [
+  "Diesen Spieler-Tag gibt es nicht.",
+  "This player tag does not exist."
+ ],
+ "plan_mumu": [
+  "MuMu ist nicht installiert.",
+  "MuMu is not installed."
+ ],
+ "tag_none": [
+  "Das hat nicht geklappt. Trag den Spieler-Tag bitte selbst ein.",
+  "That did not work. Please enter the player tag yourself."
+ ],
+ "watch_over": [
+  "Verlängerung, {a}:{b}",
+  "Overtime, {a}:{b}"
+ ],
+ "watch_close": [
+  "Es steht {a}:{b} und wird eng.",
+  "It is {a}:{b} and close."
+ ],
+ "tag_ok": [
+  "Spieler-Tag eingetragen",
+  "Player tag entered"
+ ],
+ "su_waited": [
+  "Das hat zu lange gedauert.",
+  "That took too long."
+ ],
+ "g_phone": [
+  "Handy",
+  "Phone"
+ ],
+ "ring_n": [
+  "{n:Match|Matches}",
+  "{n:match|matches}"
+ ],
+ "set_phone": [
+  "Fernsteuerung",
+  "Remote"
+ ],
+ "then": [
+  "Danach",
+  "Afterwards"
+ ],
+ "then_none": [
+  "Nur stoppen",
+  "Just stop"
+ ],
+ "then_pc": [
+  "Danach PC ausschalten",
+  "Then turn off the PC"
+ ],
+ "then_mumu": [
+  "Danach MuMu schließen",
+  "Then close MuMu"
+ ],
+ "then_go": [
+  "Doch weiterspielen",
+  "Keep playing after all"
+ ],
+ "then_pc_on": [
+  "Stoppt, danach PC aus",
+  "Stopping, then PC off"
+ ],
+ "then_mumu_on": [
+  "Stoppt, danach MuMu zu",
+  "Stopping, then MuMu closed"
+ ]
+}

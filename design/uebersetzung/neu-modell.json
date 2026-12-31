@@ -1,0 +1,4 @@
+{
+  "modell_broken": ["Das Modell ließ sich nicht entschlüsseln.", "The model could not be decrypted.", "Le modèle n’a pas pu être déchiffré.", "No se pudo descifrar el modelo.", "Impossibile decifrare il modello.", "Não foi possível descriptografar o modelo.", "Не удалось расшифровать модель.", "无法解密模型。"],
+  "modell_lease": ["Zu lange offline. Verbinde dich einmal mit dem Dienst.", "Offline too long. Connect to the service once.", "Hors ligne trop longtemps. Connecte-toi une fois au service.", "Sin conexión demasiado tiempo. Conéctate una vez al servicio.", "Offline troppo a lungo. Collegati una volta al servizio.", "Offline por muito tempo. Conecte-se uma vez ao serviço.", "Слишком долго офлайн. Подключитесь к сервису один раз.", "离线太久。请连接一次服务。"]
+}

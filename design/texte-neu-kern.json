@@ -1,0 +1,116 @@
+{
+ "tag_playing": [
+  "Das geht, sobald der Bot nicht mehr spielt.",
+  "This works once the bot has stopped playing."
+ ],
+ "csv_head": [
+  "Datum;Uhrzeit;Ergebnis;Kronen Du;Kronen Gegner;Dauer in Sekunden;Gegner;Trophäen",
+  "Date;Time;Result;Crowns you;Crowns opponent;Seconds;Opponent;Trophies"
+ ],
+ "score_line": [
+  "{w} {w:Sieg|Siege}, {l} {l:Niederlage|Niederlagen}",
+  "{w} {w:win|wins}, {l} {l:loss|losses}",
+  "{w} {w:victoire|victoires}, {l} {l:défaite|défaites}",
+  "{w} {w:victoria|victorias}, {l} {l:derrota|derrotas}",
+  "{w} {w:vittoria|vittorie}, {l} {l:sconfitta|sconfitte}",
+  "{w} {w:vitória|vitórias}, {l} {l:derrota|derrotas}",
+  "Побед: {w}, поражений: {l}",
+  "{w} 胜 {l} 负"
+ ],
+ "no_shot": [
+  "Ohne Bild, denn das Spiel ist nicht vorne.",
+  "No picture, the game is not in front."
+ ],
+ "stops_after": [
+  "Stoppt nach diesem Match",
+  "Stops after this match"
+ ],
+ "stays_on": [
+  "Du bist noch da, der PC bleibt an.",
+  "You are still here, the PC stays on."
+ ],
+ "plan_net": [
+  "Keine Verbindung zum Internet",
+  "No connection to the internet"
+ ],
+ "won_back": [
+  "nach Rückstand",
+  "after being behind"
+ ],
+ "won_last": [
+  "in letzter Sekunde",
+  "at the last second"
+ ],
+ "won_close": [
+  "ganz knapp",
+  "very close"
+ ],
+ "no_video": [
+  "Zu diesem Match gibt es keine Aufnahme.",
+  "There is no recording of this match."
+ ],
+ "video_short": [
+  "Die Aufnahme ist zu kurz für ein Video.",
+  "The recording is too short for a video."
+ ],
+ "video_failed": [
+  "Das Video konnte nicht gespeichert werden.",
+  "The video could not be saved."
+ ],
+ "bk_bad": [
+  "Diese Datei ist keine Sicherung von Orange.",
+  "This file is not a backup of Orange."
+ ],
+ "bk_repaired": [
+  "Die Einstellungen waren beschädigt. Es gilt der Stand vom {day}.",
+  "The settings were damaged. Those of {day} apply."
+ ],
+ "bk_on": [
+  "An",
+  "On"
+ ],
+ "bk_daily": [
+  "Matches am Tag",
+  "Matches a day"
+ ],
+ "bk_wins": [
+  "Siege am Tag",
+  "Wins a day"
+ ],
+ "bk_presets": [
+  "Eigene Vorlagen",
+  "Your presets"
+ ],
+ "bk_value": [
+  "{n}: {b} statt {a}",
+  "{n}: {b} instead of {a}"
+ ],
+ "bk_one": [
+  "{n}",
+  "{n}"
+ ],
+ "undo_value": [
+  "Zurückgesetzt: {n}, {v}",
+  "Changed back: {n}, {v}"
+ ],
+ "undo_one": [
+  "Zurückgesetzt: {n}",
+  "Changed back: {n}"
+ ],
+ "undo_many": [
+  "Die letzte Änderung ist zurückgenommen.",
+  "The last change has been taken back."
+ ],
+ "undo_account": [
+  "{n} ist wieder da.",
+  "{n} is back."
+ ],
+ "undo_link": [
+  "{n} ist wieder verbunden.",
+  "{n} is connected again."
+ ],
+ "undo_key": [
+  "Der Zugang zu Supercell ist wieder da.",
+  "The access to Supercell is back."
+ ]
+}

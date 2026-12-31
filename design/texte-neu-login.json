@@ -1,0 +1,70 @@
+{
+ "login": [
+  "Anmeldung",
+  "Sign-in"
+ ],
+ "login_title": [
+  "Gib deinen Code ein",
+  "Enter your code"
+ ],
+ "login_go": [
+  "Anmelden",
+  "Sign in"
+ ],
+ "login_out": [
+  "Abmelden",
+  "Sign out"
+ ],
+ "login_until": [
+  "Gültig bis {at}",
+  "Valid until {at}"
+ ],
+ "login_no_net": [
+  "Ohne Verbindung noch bis {at}",
+  "Without a connection until {at}"
+ ],
+ "login_needed": [
+  "Orange ist nicht angemeldet.",
+  "Orange is not signed in."
+ ],
+ "login_bad_code": [
+  "Dieser Code stimmt nicht.",
+  "This code is not right."
+ ],
+ "login_expired": [
+  "Dieser Code ist abgelaufen.",
+  "This code has expired."
+ ],
+ "login_revoked": [
+  "Diese Einladung ist gesperrt.",
+  "This invitation is blocked."
+ ],
+ "login_too_many_devices": [
+  "Dieser Code wird schon auf allen erlaubten PCs benutzt. Melde dich auf einem davon ab.",
+  "This code is already in use on every PC it allows. Sign out on one of them."
+ ],
+ "login_daily_off": [
+  "Der Tagescode ist zurzeit abgeschaltet.",
+  "The daily code is switched off at the moment."
+ ],
+ "login_bad_session": [
+  "Dieser PC wurde abgemeldet.",
+  "This PC has been signed out."
+ ],
+ "login_slow": [
+  "Zu viele Versuche. Weiter geht es in {s}.",
+  "Too many attempts. Try again in {s}."
+ ],
+ "login_offline": [
+  "Der Anmeldedienst ist gerade nicht erreichbar.",
+  "The sign-in service cannot be reached right now."
+ ],
+ "login_broken": [
+  "Die Anmeldung ist falsch eingerichtet.",
+  "Signing in is not set up correctly."
+ ],
+ "fin_login": [
+  "Nicht mehr angemeldet: {w} {w:Sieg|Siege}, {l} {l:Niederlage|Niederlagen}",
+  "No longer signed in: {w} {w:win|wins}, {l} {l:loss|losses}"
+ ]
+}

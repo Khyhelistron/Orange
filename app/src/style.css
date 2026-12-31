@@ -1,0 +1,86 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@font-face { font-family: Hanken; src: url("./fonts/HankenGrotesk.woff2") format("woff2"); font-weight: 100 900; }
+
+:root {
+  --bg: #f5f3ef; --top: #f2f0eb; --end: #f8f6f3; --ink: #17181a; --soft: #5b5b5f; --card: #fff; --raised: #fff; --line: rgb(40 34 28 / .13); --draw: #8a8883; --loss: #8a8883; --down: #17181a; --elixir: #9550c6; --stop: #d2143a; --foe: #17181a;
+  --accent: #ff6200; --accent-hover: #ff7420; --on: #170800; --logo: #ff6200;
+  --edge: 0 0 0 1px rgb(70 50 30 / .24); --edge-up: 0 0 0 1px rgb(70 50 30 / .26), 0 3px 10px rgb(70 50 30 / .14); --lift: 0 1px 2px rgb(60 50 40 / .06), 0 12px 32px rgb(60 50 40 / .08);
+  --pill: 999px; --round: 1; --font: Hanken, "Segoe UI Variable", "Segoe UI", "Microsoft YaHei UI", sans-serif; --big-weight: 700; --big-space: -.045em; --big-stroke: .098em; --pace: 1;
+}
+/* every value above belongs to the skin (skin.ts); `inline` lets a part of the page wear another one */
+@theme inline {
+  --color-background: var(--bg); --color-foreground: var(--ink); --color-primary: var(--accent); --color-primary-hover: var(--accent-hover); --color-on: var(--on); --color-ring: var(--accent);
+  --color-soft: var(--soft); --color-card: var(--card); --color-raised: var(--raised); --color-line: var(--line); --color-draw: var(--draw); --color-elixir: var(--elixir); --color-stop: var(--stop); --color-loss: var(--loss); --color-down: var(--down); --color-foe: var(--foe);
+  --shadow-card: var(--lift);
+  --radius-pill: var(--pill); --radius-2xl: calc(1rem * var(--round)); --radius-xl: calc(.75rem * var(--round)); --radius-lg: calc(.5rem * var(--round)); --radius-md: calc(.375rem * var(--round));
+  --font-sans: var(--font);
+}
+html, body, #root { height: 100%; overflow: hidden; }
+body { font: 450 17px/1.4 var(--font); font-variant-numeric: lining-nums tabular-nums; -webkit-font-smoothing: antialiased; user-select: none; cursor: default; }
+/* whatever wears a skin: the window itself, a card in the gallery, the stage of the kit */
+.skin { background: linear-gradient(var(--top), var(--end)); color: var(--ink); font-family: var(--font); }
+button { cursor: pointer; }
+button:focus-visible, input:focus-visible { outline: 2px solid var(--ink); outline-offset: 3px; }
+[role="listbox"] button[role="option"]:focus-visible { outline-offset: -2px; }
+@layer components { .big { font-weight: var(--big-weight); letter-spacing: var(--big-space); line-height: 1; }
+  /* plus and minus in front of the big number: drawn, so they look right in any typeface */
+  .sign { display: inline-block; position: relative; width: .29em; height: var(--big-stroke); margin: 0 .055em 0 .05em; vertical-align: calc(.35em - var(--big-stroke) / 2); background: currentColor; }
+  .sign.plus::after { content: ""; position: absolute; left: 50%; top: 50%; width: var(--big-stroke); height: .29em; transform: translate(-50%, -50%); background: inherit; }
+  /* the one surface every quiet control has */
+  .flat { background: var(--card); box-shadow: var(--edge); transition: scale .15s, box-shadow .15s; }
+  .flat:hover { box-shadow: var(--edge-up); } }
+
+/* the wordmark: its "O" is a slice of orange; in the Christmas weeks it hangs from the window's edge */
+.word { display: inline-block; line-height: 1; white-space: nowrap; }
+.word > .range { display: inline-block; height: .74em; vertical-align: -.22em; fill: currentColor; stroke: currentColor; stroke-width: 22; stroke-linejoin: round; overflow: visible; }
+.word > i { display: inline-block; position: relative; width: .82em; height: .82em; margin-right: .115em; vertical-align: -.05em; transform-origin: 50% -1.8em; }
+.word i svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.word u { position: absolute; left: 50%; bottom: calc(100% + .05em); width: 1px; height: 6em; transform: translateX(-50%); background: currentColor; }
+.word b { position: absolute; left: 50%; bottom: 100%; width: .18em; height: .075em; margin: 0 0 -.02em -.09em; border-radius: .03em .03em 0 0; background: currentColor; }
+
+input[type="time"]::-webkit-calendar-picker-indicator { display: none; }
+input[type="time"]::-webkit-datetime-edit { display: block; width: 100%; padding: 0; text-align: center; }
+input[type="range"] { appearance: none; height: 32px; background: none; cursor: pointer; }
+input[type="range"]::-webkit-slider-runnable-track { height: 6px; border-radius: var(--pill); background: linear-gradient(90deg, var(--accent) var(--at, 0%), var(--line) 0); }
+input[type="range"]::-webkit-slider-thumb { appearance: none; width: 20px; height: 20px; margin-top: -7px; border-radius: var(--pill); background: var(--accent); box-shadow: 0 0 0 4px var(--bg); }
+.scroll { overflow-y: auto; scrollbar-gutter: stable; }
+.scroll::-webkit-scrollbar { width: 12px; }
+.scroll::-webkit-scrollbar-thumb { border: 3px solid transparent; border-radius: 6px; }
+.scroll:hover::-webkit-scrollbar-thumb { background: var(--line) content-box; }
+.scroll::-webkit-scrollbar-thumb:hover { background-color: var(--draw) !important; }
+@media (prefers-reduced-motion: reduce) { *, ::before, ::after { animation: none !important; transition-duration: .01ms !important; transition-delay: 0s !important; } }
+
+/* signs that come in after the drawing they belong to */
+.arrive { animation: arrive .3s cubic-bezier(.2,.8,.2,1) var(--wait, 0s) backwards; }
+@keyframes arrive { from { opacity: 0; transform: translateY(6px); } }
+
+/* a short bar that wanders: at work, nobody knows how long */
+.sweep { animation: sweep 1.1s ease-in-out infinite alternate; }
+@keyframes sweep { to { translate: 200% 0; } }
+@media (prefers-reduced-motion: reduce) { .sweep { animation: none; } }
+
+/* changing the skin: the new one lies on top and spreads (wear.ts) */
+::view-transition-old(root), ::view-transition-new(root) { animation: none; mix-blend-mode: normal; }
+
+/* ---------------------------------------------------------------- movement (Party.tsx, acts.ts, Match.tsx) */
+:root { --out: cubic-bezier(.22, 1, .36, 1); --in: cubic-bezier(.4, 0, 1, 1); }
+/* the slice inside its place: `em` jumps and is squeezed on the ground, the svg turns */
+.word em { display: block; position: relative; width: 100%; height: 100%; transform-origin: 50% 100%; }
+/* during an act: a window in front of all outlines the slice will have */
+.word .spin { display: block; width: 100%; height: 100%; } .word .turn { position: absolute; left: 50%; top: 50%; overflow: hidden; } .word .turn canvas { display: block; max-width: none; }
+.word .drop { position: absolute; left: 50%; top: 50%; border-radius: 50%; background: var(--logo); opacity: 0; pointer-events: none; }
+.word > .range { position: relative; } .word > .range > span { position: absolute; top: 0; height: 100%; } .word > .range svg { display: block; width: 100%; height: 100%; overflow: visible; }
+/* the bar of a tower: a round window, the filling slides in it */
+.bar { overflow: hidden; border-radius: var(--pill); background: color-mix(in srgb, currentColor 10%, transparent); transition: transform calc(.18s / var(--pace)) var(--out); }
+.bar > i { display: block; height: 100%; border-radius: inherit; background: var(--accent); transition: transform calc(.5s / var(--pace)) var(--out); } .bar.foe > i { background: var(--foe); }
+.bar.down { transform: scaleY(.16); transition-delay: calc(.3s / var(--pace)); } .bar.down > i { transition: transform calc(.3s / var(--pace)) cubic-bezier(.5, 0, .9, .5); }
+.fallen { animation: show calc(.18s / var(--pace)) calc(.32s / var(--pace)) var(--out) backwards; } .leave { animation: leave calc(.12s / var(--pace)) var(--in) forwards; } .come { animation: show calc(.2s / var(--pace)) var(--out) backwards; }
+/* the first picture of a match: both sides come in from outside, the bars fill */
+.begin .own, .begin .other, .begin .middle { animation: side calc(.38s / var(--pace)) var(--out) backwards; } .begin .own { --x: -32px; } .begin .other { --x: 32px; } .begin .middle { animation-name: near; }
+.begin .bar > i { animation: fill calc(.6s / var(--pace)) calc(.14s / var(--pace)) var(--out) backwards; } .begin .foe > i { --x: 100%; }
+@keyframes show { from { opacity: 0; } } @keyframes leave { to { opacity: 0; transform: translateY(-12px); } } @keyframes side { from { opacity: 0; transform: translateX(var(--x)); } } @keyframes near { from { opacity: 0; transform: scale(.94); } } @keyframes fill { from { transform: translateX(var(--x, -100%)); } }
+@media (prefers-reduced-motion: reduce) { .leave { opacity: 0; } }
+::view-transition { pointer-events: none; }
+input[type="search"]::-webkit-search-cancel-button { display: none; }

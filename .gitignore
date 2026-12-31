@@ -1,0 +1,28 @@
+# --- schwere Ordner: nicht ins Repo ---
+/Programm/
+/.cache/
+/app/node_modules/
+/app/dist/
+/app/src-tauri/target/
+/app/src-tauri/gen/
+
+# --- Testfassung, Testdaten, alte Staende ---
+/test/
+/testdaten/
+/alt/
+/bewertung/
+/quelle/
+
+# --- Schluessel ---
+/geheim/
+
+# --- Entwuerfe ---
+/design/logos/
+/design/klang/
+
+# --- System ---
+.DS_Store
+Thumbs.db
+*.log
+__pycache__/
+*.pyc

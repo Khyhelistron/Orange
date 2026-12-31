@@ -1,0 +1,1362 @@
+{
+ "play_on": [
+  "Continuer à jouer",
+  "Seguir jugando"
+ ],
+ "no_picture": [
+  "Image d’il y a {s} s",
+  "Imagen de hace {s} s"
+ ],
+ "give_up": [
+  "Abandonner ?",
+  "¿Abandonar?"
+ ],
+ "tg_group": [
+  "Telegram n’est plus associé. Dans un groupe, tout le monde pourrait lire et donner des ordres. Associe-le à nouveau, seul avec le bot.",
+  "Telegram ya no está vinculado. En un grupo, todos podrían leer y dar órdenes. Vincúlalo de nuevo, a solas con el bot."
+ ],
+ "tg_old": [
+  "Message arrivé trop tard, rien n’a été fait. Renvoie-le.",
+  "Llegó demasiado tarde y no se ejecutó. Envíalo otra vez."
+ ],
+ "tg_enough": [
+  "Trop de tentatives. Attends cinq minutes.",
+  "Demasiados intentos. Espera cinco minutos."
+ ],
+ "dc_here": [
+  "Tes résultats et tes images arriveront ici désormais.",
+  "A partir de ahora, tus resultados e imágenes llegan aquí."
+ ],
+ "dc_no_dm": [
+  "Discord ne remet pas tes rapports. Autorise dans Discord les messages privés de ton serveur.",
+  "Discord no entrega tus informes. Permite en Discord los mensajes directos de tu servidor."
+ ],
+ "tool_ask": [
+  "Orange ne sait pas de qui vient ce programme :\n{path}\n\nL’utiliser quand même ?",
+  "Orange no sabe de quién es este programa:\n{path}\n\n¿Usarlo de todos modos?"
+ ],
+ "tool_use": [
+  "Utiliser",
+  "Usar"
+ ],
+ "tag_playing": [
+  "Possible dès que le bot ne joue plus.",
+  "Podrás hacerlo cuando el bot deje de jugar."
+ ],
+ "csv_head": [
+  "Date;Heure;Résultat;Tes couronnes;Couronnes adverses;Durée en secondes;Adversaire;Trophées",
+  "Fecha;Hora;Resultado;Tus coronas;Coronas del rival;Duración en segundos;Rival;Trofeos"
+ ],
+ "no_shot": [
+  "Sans image, car le jeu n’est pas au premier plan.",
+  "Sin imagen, porque el juego no está delante."
+ ],
+ "stops_after": [
+  "S’arrête après ce match",
+  "Para tras esta partida"
+ ],
+ "stays_on": [
+  "Tu es encore là, le PC reste allumé.",
+  "Sigues aquí, el PC se queda encendido."
+ ],
+ "plan_net": [
+  "Pas de connexion Internet",
+  "Sin conexión a Internet"
+ ],
+ "won_back": [
+  "après un retard",
+  "tras ir perdiendo"
+ ],
+ "won_last": [
+  "à la dernière seconde",
+  "en el último segundo"
+ ],
+ "won_close": [
+  "de justesse",
+  "por los pelos"
+ ],
+ "no_video": [
+  "Il n’y a pas d’enregistrement de ce match.",
+  "No hay grabación de esta partida."
+ ],
+ "video_short": [
+  "L’enregistrement est trop court pour une vidéo.",
+  "La grabación es demasiado corta para un vídeo."
+ ],
+ "video_failed": [
+  "Impossible d’enregistrer la vidéo.",
+  "No se pudo guardar el vídeo."
+ ],
+ "bk_bad": [
+  "Ce fichier n’est pas une sauvegarde d’Orange.",
+  "Este archivo no es una copia de seguridad de Orange."
+ ],
+ "bk_repaired": [
+  "Les réglages étaient endommagés. Ceux du {day} s’appliquent.",
+  "Los ajustes estaban dañados. Se usan los del {day}."
+ ],
+ "bk_on": [
+  "Activé",
+  "Sí"
+ ],
+ "bk_daily": [
+  "Matchs par jour",
+  "Partidas al día"
+ ],
+ "bk_wins": [
+  "Victoires par jour",
+  "Victorias al día"
+ ],
+ "bk_presets": [
+  "Tes modèles",
+  "Tus plantillas"
+ ],
+ "bk_value": [
+  "{n} : {b}, avant {a}",
+  "{n}: {b} en vez de {a}"
+ ],
+ "bk_one": [
+  "{n}",
+  "{n}"
+ ],
+ "undo_value": [
+  "Rétabli : {n}, {v}",
+  "Restablecido: {n}, {v}"
+ ],
+ "undo_one": [
+  "Rétabli : {n}",
+  "Restablecido: {n}"
+ ],
+ "undo_many": [
+  "La dernière modification est annulée.",
+  "Se ha deshecho el último cambio."
+ ],
+ "undo_account": [
+  "{n} est de retour.",
+  "{n} ha vuelto."
+ ],
+ "undo_link": [
+  "{n} est à nouveau connecté.",
+  "{n} vuelve a estar conectado."
+ ],
+ "undo_key": [
+  "L’accès à Supercell est rétabli.",
+  "El acceso a Supercell ha vuelto."
+ ],
+ "login": [
+  "Connexion",
+  "Acceso"
+ ],
+ "login_title": [
+  "Saisis ton code",
+  "Escribe tu código"
+ ],
+ "login_go": [
+  "Connexion",
+  "Entrar"
+ ],
+ "login_out": [
+  "Déconnecter",
+  "Desconectar"
+ ],
+ "login_until": [
+  "Valable jusqu’à {at}",
+  "Válido hasta {at}"
+ ],
+ "login_no_net": [
+  "Sans connexion, jusqu’à {at}",
+  "Sin conexión, hasta {at}"
+ ],
+ "login_needed": [
+  "Orange n’est pas connecté.",
+  "Orange no tiene la sesión iniciada."
+ ],
+ "login_bad_code": [
+  "Ce code est incorrect.",
+  "Este código no es correcto."
+ ],
+ "login_expired": [
+  "Ce code a expiré.",
+  "Este código ha caducado."
+ ],
+ "login_revoked": [
+  "Ce code est bloqué.",
+  "Este código está bloqueado."
+ ],
+ "login_too_many_devices": [
+  "Ce code est déjà utilisé sur tous les PC autorisés. Déconnecte-toi sur l’un d’eux.",
+  "Este código ya se usa en todos los PC permitidos. Cierra sesión en uno de ellos."
+ ],
+ "login_daily_off": [
+  "Ce code n’est pas valable en ce moment.",
+  "Este código no es válido ahora mismo."
+ ],
+ "login_bad_session": [
+  "Ce PC a été déconnecté.",
+  "Se ha cerrado la sesión en este PC."
+ ],
+ "login_slow": [
+  "Trop de tentatives. Réessaie dans {s}.",
+  "Demasiados intentos. Prueba de nuevo en {s}."
+ ],
+ "login_offline": [
+  "Le service de connexion est injoignable pour le moment.",
+  "El servicio de acceso no está disponible ahora mismo."
+ ],
+ "login_broken": [
+  "Connexion impossible avec cette version. Demande à la personne qui t’a fourni Orange.",
+  "Con esta versión no se puede iniciar sesión. Pregunta a quien te dio Orange."
+ ],
+ "fin_login": [
+  "Déconnecté : {w} {w:victoire|victoires}, {l} {l:défaite|défaites}",
+  "Sesión cerrada: {w} {w:victoria|victorias}, {l} {l:derrota|derrotas}"
+ ],
+ "nav_skins": [
+  "Skins",
+  "Skins"
+ ],
+ "sk_edit": [
+  "Modifier",
+  "Editar"
+ ],
+ "sk_share": [
+  "Partager",
+  "Compartir"
+ ],
+ "sk_file": [
+  "Enregistrer en fichier",
+  "Guardar como archivo"
+ ],
+ "sk_code": [
+  "Copier le code",
+  "Copiar código"
+ ],
+ "sk_copied": [
+  "Code copié",
+  "Código copiado"
+ ],
+ "sk_code_less": [
+  "Code copié, mais sans tes images, sons et polices. Ils sont seulement dans le fichier.",
+  "Código copiado, pero sin tus imágenes, sonidos y fuentes. Solo están en el archivo."
+ ],
+ "sk_saved_file": [
+  "Fichier enregistré",
+  "Archivo guardado"
+ ],
+ "sk_load": [
+  "Charger skin",
+  "Cargar skin"
+ ],
+ "sk_paste": [
+  "Coller un code",
+  "Pegar código"
+ ],
+ "sk_loaded": [
+  "{n} chargé",
+  "{n} cargado"
+ ],
+ "sk_bad": [
+  "Ce n’est pas un skin pour Orange.",
+  "Eso no es un skin para Orange."
+ ],
+ "sk_too_big": [
+  "Le skin est trop lourd. Prends une image plus petite ou un son plus court.",
+  "El skin es demasiado grande. Usa una imagen más pequeña o un sonido más corto."
+ ],
+ "sk_drop": [
+  "Lâche pour l’essayer",
+  "Suelta para ponértelo"
+ ],
+ "sk_mine": [
+  "Tes skins",
+  "Tus skins"
+ ],
+ "sk_by": [
+  "de {n}",
+  "de {n}"
+ ],
+ "sk_done": [
+  "Terminé",
+  "Listo"
+ ],
+ "sk_undo": [
+  "Annuler",
+  "Deshacer"
+ ],
+ "sk_dice": [
+  "Au hasard",
+  "Al azar"
+ ],
+ "sk_name": [
+  "Nom du skin",
+  "Nombre del skin"
+ ],
+ "sk_author": [
+  "Ton nom",
+  "Tu nombre"
+ ],
+ "sk_delete": [
+  "Supprimer",
+  "Eliminar"
+ ],
+ "sk_copy_of": [
+  "Mon {n}",
+  "Mi {n}"
+ ],
+ "sk_from": [
+  "Reprendre de",
+  "Tomar de"
+ ],
+ "sk_from_pick": [
+  "Choisir skin",
+  "Elegir skin"
+ ],
+ "sk_p_color": [
+  "Couleurs",
+  "Colores"
+ ],
+ "sk_p_back": [
+  "Arrière-plan",
+  "Fondo"
+ ],
+ "sk_p_shape": [
+  "Formes",
+  "Formas"
+ ],
+ "sk_p_type": [
+  "Police",
+  "Fuente"
+ ],
+ "sk_p_move": [
+  "Animation",
+  "Movimiento"
+ ],
+ "sk_p_sound": [
+  "Sons",
+  "Sonidos"
+ ],
+ "sk_p_home": [
+  "Accueil",
+  "Inicio"
+ ],
+ "sk_accent": [
+  "Accent",
+  "Acento"
+ ],
+ "sk_paper": [
+  "Fond",
+  "Base"
+ ],
+ "sk_ink": [
+  "Texte",
+  "Texto"
+ ],
+ "sk_foe": [
+  "Adversaire",
+  "Rival"
+ ],
+ "sk_elixir": [
+  "Élixir",
+  "Elixir"
+ ],
+ "sk_logo": [
+  "Logo",
+  "Logo"
+ ],
+ "sk_own_color": [
+  "Ta couleur",
+  "Color propio"
+ ],
+ "sk_b_plain": [
+  "Uni",
+  "Liso"
+ ],
+ "sk_b_glow": [
+  "Lueur",
+  "Brillo"
+ ],
+ "sk_b_slice": [
+  "Tranche",
+  "Rodaja"
+ ],
+ "sk_b_waves": [
+  "Vagues",
+  "Ondas"
+ ],
+ "sk_b_dots": [
+  "Points",
+  "Puntos"
+ ],
+ "sk_b_lines": [
+  "Rayures",
+  "Rayas"
+ ],
+ "sk_b_grain": [
+  "Papier",
+  "Papel"
+ ],
+ "sk_b_image": [
+  "Ton image",
+  "Tu imagen"
+ ],
+ "sk_power": [
+  "Force",
+  "Fuerza"
+ ],
+ "sk_veil": [
+  "Voile",
+  "Velo"
+ ],
+ "sk_blur": [
+  "Flou",
+  "Desenfoque"
+ ],
+ "sk_round": [
+  "Arrondi",
+  "Redondeo"
+ ],
+ "sk_edge": [
+  "Bords",
+  "Bordes"
+ ],
+ "sk_lift": [
+  "Ombres",
+  "Sombras"
+ ],
+ "sk_weight": [
+  "Graisse des titres",
+  "Grosor de los títulos"
+ ],
+ "sk_f_hanken": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_f_segoe": [
+  "Windows",
+  "Windows"
+ ],
+ "sk_f_bahn": [
+  "Technique",
+  "Técnica"
+ ],
+ "sk_f_serif": [
+  "Classique",
+  "Clásica"
+ ],
+ "sk_f_mono": [
+  "Console",
+  "Consola"
+ ],
+ "sk_f_round": [
+  "Détendue",
+  "Informal"
+ ],
+ "sk_f_own": [
+  "Ta police",
+  "Tu fuente"
+ ],
+ "sk_page": [
+  "Transition",
+  "Cambio de página"
+ ],
+ "sk_m_rise": [
+  "Monter",
+  "Subir"
+ ],
+ "sk_m_slide": [
+  "Glisser",
+  "Deslizar"
+ ],
+ "sk_m_zoom": [
+  "Grandir",
+  "Crecer"
+ ],
+ "sk_m_fade": [
+  "Fondu",
+  "Fundido"
+ ],
+ "sk_m_none": [
+  "Sans",
+  "Sin"
+ ],
+ "sk_pace": [
+  "Vitesse",
+  "Ritmo"
+ ],
+ "sk_win": [
+  "Quand le bot gagne",
+  "Cuando gana el bot"
+ ],
+ "sk_w_roll": [
+  "Tranche roulante",
+  "Rodaja que rueda"
+ ],
+ "sk_w_burst": [
+  "Morceaux volants",
+  "Trozos volando"
+ ],
+ "sk_w_juice": [
+  "Jus qui gicle",
+  "Salpica zumo"
+ ],
+ "sk_w_none": [
+  "Rien",
+  "Nada"
+ ],
+ "sk_show": [
+  "Aperçu",
+  "Ver"
+ ],
+ "sk_ground": [
+  "L’arrière-plan bouge aussi",
+  "El fondo también se mueve"
+ ],
+ "sk_pack": [
+  "Pack de sons",
+  "Pack de sonidos"
+ ],
+ "sk_s_orange": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_s_wood": [
+  "Bois",
+  "Madera"
+ ],
+ "sk_s_arena": [
+  "Arène",
+  "Arena"
+ ],
+ "sk_s_glass": [
+  "Verre",
+  "Vidrio"
+ ],
+ "sk_s_chip": [
+  "Arcade",
+  "Recreativa"
+ ],
+ "sk_s_none": [
+  "Silence",
+  "Silencio"
+ ],
+ "sk_own_sound": [
+  "Ton son",
+  "Tu sonido"
+ ],
+ "sk_listen": [
+  "Écouter",
+  "Escuchar"
+ ],
+ "sk_e_open": [
+  "Orange s’ouvre",
+  "Orange se abre"
+ ],
+ "sk_e_start": [
+  "Départ du bot",
+  "El bot inicia"
+ ],
+ "sk_e_stop": [
+  "Arrêt du bot",
+  "El bot para"
+ ],
+ "sk_e_win": [
+  "Victoire",
+  "Victoria"
+ ],
+ "sk_e_crowns3": [
+  "Victoire à trois couronnes",
+  "Victoria con tres coronas"
+ ],
+ "sk_e_loss": [
+  "Défaite",
+  "Derrota"
+ ],
+ "sk_e_draw": [
+  "Match nul",
+  "Empate"
+ ],
+ "sk_e_tower": [
+  "Une tour adverse tombe",
+  "Cae una torre rival"
+ ],
+ "sk_e_lost": [
+  "Une de tes tours tombe",
+  "Cae una torre tuya"
+ ],
+ "sk_e_alert": [
+  "Quelque chose cloche",
+  "Algo va mal"
+ ],
+ "sk_e_goal": [
+  "Objectif atteint",
+  "Meta alcanzada"
+ ],
+ "sk_e_tick": [
+  "Boutons",
+  "Botones"
+ ],
+ "sk_big": [
+  "Grand chiffre",
+  "Número grande"
+ ],
+ "sk_h_balance": [
+  "Bilan",
+  "Balance"
+ ],
+ "sk_h_rate": [
+  "% victoires",
+  "% victorias"
+ ],
+ "sk_h_streak": [
+  "Série",
+  "Racha"
+ ],
+ "sk_chart": [
+  "Graphique",
+  "Gráfico"
+ ],
+ "sk_c_line": [
+  "Ligne",
+  "Línea"
+ ],
+ "sk_c_soft": [
+  "Ligne douce",
+  "Línea suave"
+ ],
+ "sk_c_bars": [
+  "Barres",
+  "Barras"
+ ],
+ "sk_c_none": [
+  "Sans",
+  "Sin"
+ ],
+ "sk_counts": [
+  "Victoires et défaites à côté",
+  "Victorias y derrotas al lado"
+ ],
+ "sk_turn": [
+  "Changer tout seul",
+  "Cambiar solo"
+ ],
+ "sk_t_off": [
+  "Jamais",
+  "Nunca"
+ ],
+ "sk_t_day": [
+  "Chaque jour",
+  "Cada día"
+ ],
+ "sk_t_start": [
+  "À chaque démarrage",
+  "En cada inicio"
+ ],
+ "sk_bad_file": [
+  "Orange ne peut pas lire ce fichier.",
+  "Orange no puede leer este archivo."
+ ],
+ "sk_long_sound": [
+  "Le son dépasse huit secondes et a été raccourci.",
+  "El sonido dura más de ocho segundos y se ha recortado."
+ ],
+ "sk_match": [
+  "Match",
+  "Partida"
+ ],
+ "sk_n_orange": [
+  "Orange",
+  "Orange"
+ ],
+ "sk_n_blood": [
+  "Sanguine",
+  "Sanguina"
+ ],
+ "sk_n_lime": [
+  "Lime",
+  "Lima"
+ ],
+ "sk_n_lemon": [
+  "Citron",
+  "Limón"
+ ],
+ "sk_n_grape": [
+  "Pamplemousse",
+  "Pomelo"
+ ],
+ "sk_n_berga": [
+  "Bergamote",
+  "Bergamota"
+ ],
+ "sk_n_paper": [
+  "Papier",
+  "Papel"
+ ],
+ "sk_n_night": [
+  "Minuit",
+  "Medianoche"
+ ],
+ "sk_n_term": [
+  "Console",
+  "Consola"
+ ],
+ "sk_n_arena": [
+  "Arène",
+  "Arena"
+ ],
+ "sk_n_spritz": [
+  "Spritz",
+  "Spritz"
+ ],
+ "sk_n_ink": [
+  "Noir et blanc",
+  "Blanco y negro"
+ ],
+ "in_row_win": [
+  "{n:victoire|victoires} d’affilée",
+  "{n:victoria seguida|victorias seguidas}"
+ ],
+ "in_row_loss": [
+  "{n:défaite|défaites} d’affilée",
+  "{n:derrota seguida|derrotas seguidas}"
+ ],
+ "in_row_draw": [
+  "{n:nul|nuls} d’affilée",
+  "{n:empate seguido|empates seguidos}"
+ ],
+ "tag_fetch": [
+  "Récupérer du jeu",
+  "Leer del juego"
+ ],
+ "tag_busy": [
+  "Récupération",
+  "Leyendo"
+ ],
+ "away_line": [
+  "Depuis {at} : {w} {w:victoire|victoires}, {l} {l:défaite|défaites}",
+  "Desde las {at}: {w} {w:victoria|victorias}, {l} {l:derrota|derrotas}"
+ ],
+ "look_at": [
+  "Voir",
+  "Ver"
+ ],
+ "pc_off": [
+  "Le PC s’éteint dans {s} secondes.",
+  "El PC se apaga en {s} segundos."
+ ],
+ "pc_stay": [
+  "Garder allumé",
+  "No apagar"
+ ],
+ "deck_other": [
+  "Un autre deck est choisi dans le jeu.",
+  "En el juego hay otro mazo elegido."
+ ],
+ "deck_take": [
+  "Mettre le bon deck",
+  "Usar el mazo correcto"
+ ],
+ "balance": [
+  "Bilan",
+  "Balance"
+ ],
+ "res_open": [
+  "Résultat inconnu",
+  "Resultado incierto"
+ ],
+ "earlier": [
+  "Matchs précédents",
+  "Partidas anteriores"
+ ],
+ "later": [
+  "Matchs suivants",
+  "Partidas siguientes"
+ ],
+ "first_now": [
+  "Le premier match est en cours",
+  "La primera partida está en marcha"
+ ],
+ "against": [
+  "contre {n}",
+  "contra {n}"
+ ],
+ "video_save": [
+  "Enregistrer en vidéo",
+  "Guardar como vídeo"
+ ],
+ "video_busy": [
+  "Enregistrement",
+  "Guardando"
+ ],
+ "video_saved": [
+  "Vidéo enregistrée",
+  "Vídeo guardado"
+ ],
+ "su_row": [
+  "Vérifier l’installation",
+  "Comprobar instalación"
+ ],
+ "su_tr_why": [
+  "Pour cela, Orange crée un compte gratuit chez Supercell. Il peut seulement lire les données de jeu. Les requêtes passent par le service RoyaleAPI.",
+  "Para ello, Orange crea una cuenta gratuita en Supercell. Solo puede leer datos del juego. Las consultas pasan por el servicio RoyaleAPI."
+ ],
+ "su_private": [
+  "Orange n’enregistre pas ton mot de passe.",
+  "Orange no guarda tu contraseña."
+ ],
+ "su_bios_why": [
+  "La virtualisation est désactivée sur ton PC. Sans elle, Android ne fonctionne pas.",
+  "La virtualización está desactivada en tu PC. Sin ella, Android no funciona."
+ ],
+ "su_bios_photo": [
+  "Prends cette page en photo, Orange sera fermé pendant le redémarrage.",
+  "Haz una foto de esta página, Orange estará cerrado durante el reinicio."
+ ],
+ "su_help": [
+  "Une fenêtre MuMu est ouverte ? Clique dessus sur « Install now ».",
+  "¿Hay una ventana de MuMu abierta? Haz clic allí en «Install now»."
+ ],
+ "record_hint": [
+  "Environ 30 Mo par match",
+  "Unos 30 MB por partida"
+ ],
+ "keep": [
+  "Matchs à garder",
+  "Grabaciones a guardar"
+ ],
+ "keep_gb": [
+  "Espace maximal",
+  "Espacio máximo"
+ ],
+ "keep_wins": [
+  "Garder aussi les 50 dernières victoires",
+  "Guardar también las últimas 50 victorias"
+ ],
+ "awake": [
+  "Garder le PC éveillé en jeu",
+  "Mantener el PC activo al jugar"
+ ],
+ "schedule_hint": [
+  "Le PC doit être allumé",
+  "El PC debe estar activo"
+ ],
+ "long_every": [
+  "Matchs avant la longue pause",
+  "Partidas hasta la pausa larga"
+ ],
+ "g_results": [
+  "Limites du jour",
+  "Límites diarios"
+ ],
+ "lim_daily": [
+  "Matchs",
+  "Partidas"
+ ],
+ "lim_wins": [
+  "Victoires",
+  "Victorias"
+ ],
+ "lim_streak": [
+  "Défaites d’affilée",
+  "Derrotas seguidas"
+ ],
+ "lim_balance": [
+  "Défaites de plus que de victoires",
+  "Más derrotas que victorias"
+ ],
+ "connect": [
+  "Connecter",
+  "Conectar"
+ ],
+ "acc_vm": [
+  "Numéro de la fenêtre MuMu",
+  "Número de la ventana de MuMu"
+ ],
+ "acc_key_own": [
+  "J’ai une clé API",
+  "Tengo una clave API"
+ ],
+ "acc_gone": [
+  "{n} supprimé",
+  "{n} eliminada"
+ ],
+ "cut": [
+  "Connexion coupée",
+  "Desconectado"
+ ],
+ "g_remote": [
+  "Piloter du téléphone",
+  "Control desde el móvil"
+ ],
+ "tg_on": [
+  "Telegram",
+  "Telegram"
+ ],
+ "dc_on": [
+  "Discord",
+  "Discord"
+ ],
+ "remote_exciting": [
+  "Matchs marquants seulement",
+  "Solo partidas especiales"
+ ],
+ "logs": [
+  "Journal d’erreurs",
+  "Registro de errores"
+ ],
+ "recordings": [
+  "Enregistrements",
+  "Grabaciones"
+ ],
+ "intro": [
+  "Intro à l’ouverture",
+  "Intro al abrir"
+ ],
+ "backup_save": [
+  "Sauvegarder les réglages",
+  "Guardar copia de ajustes"
+ ],
+ "backup_load": [
+  "Charger la copie",
+  "Cargar copia"
+ ],
+ "save": [
+  "Sauvegarder",
+  "Guardar"
+ ],
+ "apply": [
+  "Appliquer",
+  "Aplicar"
+ ],
+ "cancel": [
+  "Annuler",
+  "Cancelar"
+ ],
+ "backup_diff": [
+  "Ce qui va changer :",
+  "Esto cambiará:"
+ ],
+ "backup_same": [
+  "La copie est identique aux réglages actuels.",
+  "La copia es igual a los ajustes actuales."
+ ],
+ "backup_done": [
+  "Copie chargée",
+  "Copia cargada"
+ ],
+ "hotkeys": [
+  "Raccourcis partout dans Windows",
+  "Atajos en todo Windows"
+ ],
+ "hk_pause": [
+  "Pause ou reprise",
+  "Pausar o seguir"
+ ],
+ "hk_stop": [
+  "Arrêter après le match",
+  "Parar tras la partida"
+ ],
+ "hk_mini": [
+  "Petite ou grande",
+  "Pequeña o grande"
+ ],
+ "hk_press": [
+  "Tape les touches",
+  "Pulsa las teclas"
+ ],
+ "hk_bad": [
+  "Déjà utilisé par un autre programme",
+  "Ya lo usa otro programa"
+ ],
+ "key_ctrl": [
+  "Ctrl",
+  "Ctrl"
+ ],
+ "key_shift": [
+  "Maj",
+  "Mayús"
+ ],
+ "quiet": [
+  "Ni sons ni messages la nuit",
+  "Sin sonidos ni avisos de noche"
+ ],
+ "plan_next": [
+  "Prochain départ à {at}",
+  "Próximo inicio a las {at}"
+ ],
+ "plan_ok": [
+  "Prochain départ à {at}, tout est prêt",
+  "Próximo inicio a las {at}, todo listo"
+ ],
+ "plan_bad": [
+  "Le bot ne pourra pas démarrer à {at} : {why}",
+  "El bot no podrá iniciarse a las {at}: {why}"
+ ],
+ "plan_check": [
+  "Vérifier",
+  "Comprobar"
+ ],
+ "find": [
+  "Rechercher",
+  "Buscar"
+ ],
+ "find_hint": [
+  "Réglage, skin, jour ou commande",
+  "Ajuste, skin, día o comando"
+ ],
+ "find_none": [
+  "Aucun résultat",
+  "Sin resultados"
+ ],
+ "pl_title": [
+  "Modèle",
+  "Plantilla"
+ ],
+ "pl_easy": [
+  "Relax",
+  "Relajado"
+ ],
+ "pl_evening": [
+  "Soirée",
+  "Noche"
+ ],
+ "pl_night": [
+  "Nuit blanche",
+  "Madrugada"
+ ],
+ "pl_safe": [
+  "Protéger les trophées",
+  "Proteger trofeos"
+ ],
+ "pl_always": [
+  "Jour et nuit",
+  "Día y noche"
+ ],
+ "pl_add": [
+  "Perso",
+  "Propia"
+ ],
+ "pl_name": [
+  "Nom ou code",
+  "Nombre o código"
+ ],
+ "pl_on": [
+  "{n} appliqué",
+  "{n} aplicada"
+ ],
+ "pl_bad": [
+  "Ce n’est pas un modèle pour Orange.",
+  "Eso no es una plantilla para Orange."
+ ],
+ "pl_copy": [
+  "Copier le code",
+  "Copiar código"
+ ],
+ "pl_copied": [
+  "Code copié",
+  "Código copiado"
+ ],
+ "ac_ready": [
+  "Il ne manque plus que ton tag de joueur.",
+  "Solo falta tu etiqueta de jugador."
+ ],
+ "ac_safe": [
+  "Orange invente un mot de passe. Il est ensuite conservé dans le Gestionnaire d’identification de Windows.",
+  "Orange inventa una contraseña. Después queda guardada en el Administrador de credenciales de Windows."
+ ],
+ "ac_sent": [
+  "Copie le lien de l’e-mail envoyé à {mail} et colle-le ici.",
+  "Copia el enlace del correo enviado a {mail} y pégalo aquí."
+ ],
+ "one_win": [
+  "Victoire",
+  "Victoria"
+ ],
+ "one_loss": [
+  "Défaite",
+  "Derrota"
+ ],
+ "one_draw": [
+  "Match nul",
+  "Empate"
+ ],
+ "sk_c_steps": [
+  "Escalier",
+  "Escalera"
+ ],
+ "sk_c_beads": [
+  "Perles",
+  "Perlas"
+ ],
+ "sk_c_hours": [
+  "Heures",
+  "Horas"
+ ],
+ "sk_c_clock": [
+  "Horloge",
+  "Reloj"
+ ],
+ "sk_c_ring": [
+  "Anneau",
+  "Anillo"
+ ],
+ "sk_enter": [
+  "Entrée du graphique",
+  "Entrada del gráfico"
+ ],
+ "sk_i_draw": [
+  "Se dessine",
+  "Se dibuja"
+ ],
+ "sk_i_rise": [
+  "Grandit",
+  "Crece"
+ ],
+ "sk_i_pop": [
+  "En fondu",
+  "Aparece"
+ ],
+ "sk_i_none": [
+  "Direct",
+  "Directo"
+ ],
+ "sk_count": [
+  "Le chiffre change",
+  "Cambio del número"
+ ],
+ "sk_n2_roll": [
+  "Rouleaux",
+  "Rodillos"
+ ],
+ "sk_n2_up": [
+  "Compteur",
+  "Contar"
+ ],
+ "sk_n2_flip": [
+  "Volets",
+  "Paletas"
+ ],
+ "sk_n2_fade": [
+  "Fondu",
+  "Fundido"
+ ],
+ "sk_n2_none": [
+  "Direct",
+  "Directo"
+ ],
+ "no_bot": [
+  "Orange est incomplet. Télécharge-le à nouveau.",
+  "Orange está incompleto. Descárgalo de nuevo."
+ ],
+ "lim_low": [
+  "Arrêter sous ce nombre de trophées",
+  "Parar por debajo de estos trofeos"
+ ],
+ "ph_stopping": [
+  "Arrêt imminent",
+  "A punto de parar"
+ ],
+ "new_version": [
+  "Clash Royale a été mis à jour. Le bot ne s’y retrouve peut-être pas encore.",
+  "Clash Royale se ha actualizado. Puede que el bot aún no se maneje bien con la nueva versión."
+ ],
+ "bk_lost": [
+  "Les réglages étaient endommagés et ont été réinitialisés. Tes matchs sont toujours là.",
+  "Los ajustes estaban dañados y se han restablecido. Tus partidas siguen ahí."
+ ],
+ "tg_matches": [
+  "Envoyer les résultats",
+  "Enviar resultados"
+ ],
+ "season": [
+  "Logo de Noël",
+  "Logo navideño"
+ ],
+ "odd": [
+  "Le bot joue moins bien que d’habitude.",
+  "El bot está jugando peor de lo normal."
+ ],
+ "why_ended": [
+  "Le bot a planté, redémarrage",
+  "El bot se ha cerrado, reiniciando"
+ ],
+ "why_silent": [
+  "Le bot ne répond pas, redémarrage",
+  "El bot no responde, reiniciando"
+ ],
+ "why_unknown": [
+  "Le jeu est bloqué, redémarrage",
+  "El juego se ha colgado, reiniciando"
+ ],
+ "su_broken": [
+  "Orange est incomplet. Télécharge-le à nouveau.",
+  "Orange está incompleto. Descárgalo de nuevo."
+ ],
+ "bad_key": [
+  "Supercell refuse l’accès. Reconnecte les trophées.",
+  "Supercell rechaza el acceso. Vuelve a conectar los trofeos."
+ ],
+ "no_key": [
+  "Connecte d’abord les trophées.",
+  "Conecta primero los trofeos."
+ ],
+ "api_error": [
+  "Supercell ne répond pas correctement pour le moment. Réessaie plus tard.",
+  "Supercell no responde bien ahora mismo. Inténtalo más tarde."
+ ],
+ "no_net": [
+  "Supercell est injoignable.",
+  "No se puede conectar con Supercell."
+ ],
+ "battery": [
+  "Pause si batterie sous",
+  "Pausa con batería bajo"
+ ],
+ "heat": [
+  "Pause si température dès",
+  "Pausa con temperatura desde"
+ ],
+ "dc_account": [
+  "Nom ou numéro du compte, all pour tous",
+  "Nombre o número de la cuenta, all para todas"
+ ],
+ "su_s1": [
+  "MuMu",
+  "MuMu"
+ ],
+ "su_load": [
+  "Téléchargement de MuMu, où tourne Clash Royale",
+  "Descargando MuMu, donde funciona Clash Royale"
+ ],
+ "su_install": [
+  "Installation de MuMu",
+  "Instalando MuMu"
+ ],
+ "su_android": [
+  "MuMu démarre",
+  "MuMu se inicia"
+ ],
+ "su_no_android": [
+  "MuMu ne répond pas.",
+  "MuMu no responde."
+ ],
+ "su_show": [
+  "Voir MuMu",
+  "Ver MuMu"
+ ],
+ "su_follow": [
+  "Suis les étapes dans MuMu",
+  "Sigue los pasos en MuMu"
+ ],
+ "tag_lobby": [
+  "Ouvre le menu principal du jeu et réessaie.",
+  "Abre el menú principal del juego e inténtalo de nuevo."
+ ],
+ "power": [
+  "Ménager le mobile",
+  "Cuidar el móvil"
+ ],
+ "su_name": [
+  "Installation",
+  "Instalación"
+ ],
+ "dc_step1": [
+  "Ouvre la page développeur de Discord et clique sur « New Application »",
+  "Abre la página de desarrolladores de Discord y haz clic en «New Application»"
+ ],
+ "dc_step2": [
+  "Clique à gauche sur « Bot », puis sur « Reset Token »",
+  "Haz clic a la izquierda en «Bot» y luego en «Reset Token»"
+ ],
+ "pair_tg": [
+  "Scanne le code avec ton téléphone et appuie sur « Start »",
+  "Escanea el código con el móvil y toca «Start»"
+ ],
+ "already_running": [
+  "Le bot tourne déjà.",
+  "El bot ya está en marcha."
+ ],
+ "start_failed": [
+  "Le bot n’a pas pu démarrer.",
+  "No se pudo iniciar el bot."
+ ],
+ "no_emulator": [
+  "MuMu ou le téléphone est injoignable.",
+  "No se puede conectar con MuMu o el móvil."
+ ],
+ "no_account": [
+  "Ce compte n’existe pas.",
+  "Esta cuenta no existe."
+ ],
+ "not_saved": [
+  "Impossible d’enregistrer le fichier.",
+  "No se pudo guardar el archivo."
+ ],
+ "bad_tag": [
+  "Ce tag de joueur n’existe pas.",
+  "Esta etiqueta de jugador no existe."
+ ],
+ "plan_mumu": [
+  "MuMu n’est pas installé.",
+  "MuMu no está instalado."
+ ],
+ "tag_none": [
+  "Ça n’a pas marché. Saisis toi-même ton tag de joueur.",
+  "No ha funcionado. Escribe tú la etiqueta de jugador."
+ ],
+ "watch_over": [
+  "Prolongation, {a}:{b}",
+  "Prórroga, {a}:{b}"
+ ],
+ "watch_close": [
+  "Il y a {a}:{b} et c’est serré.",
+  "Van {a}:{b} y está reñido."
+ ],
+ "tag_ok": [
+  "Tag du joueur enregistré",
+  "Etiqueta de jugador guardada"
+ ],
+ "su_waited": [
+  "Ça a pris trop de temps.",
+  "Ha tardado demasiado."
+ ],
+ "g_phone": [
+  "Mobile",
+  "Móvil"
+ ],
+ "ring_n": [
+  "{n:match|matchs}",
+  "{n:partida|partidas}"
+ ],
+ "set_phone": [
+  "À distance",
+  "Control remoto"
+ ],
+ "then": [
+  "Ensuite",
+  "Después"
+ ],
+ "then_none": [
+  "Juste arrêter",
+  "Solo parar"
+ ],
+ "then_pc": [
+  "Puis éteindre le PC",
+  "Luego apagar el PC"
+ ],
+ "then_mumu": [
+  "Puis fermer MuMu",
+  "Luego cerrar MuMu"
+ ],
+ "then_go": [
+  "Continuer à jouer",
+  "Seguir jugando"
+ ],
+ "then_pc_on": [
+  "Arrêt, puis PC éteint",
+  "Para y apaga el PC"
+ ],
+ "then_mumu_on": [
+  "Arrêt, puis MuMu fermé",
+  "Para y cierra MuMu"
+ ]
+}

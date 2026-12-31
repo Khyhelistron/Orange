@@ -1,0 +1,9 @@
+{
+ "bug": ["Fehler melden", "Report a problem", "Signaler un problème", "Informar de un problema", "Segnala un problema", "Relatar um problema", "Сообщить об ошибке", "报告问题"],
+ "bug_go": ["Melden", "Report", "Signaler", "Informar", "Segnala", "Relatar", "Сообщить", "报告"],
+ "bug_note": ["Was ist passiert? (freiwillig)", "What happened? (optional)", "Que s’est-il passé ? (facultatif)", "¿Qué ha pasado? (opcional)", "Cos’è successo? (facoltativo)", "O que aconteceu? (opcional)", "Что случилось? (необязательно)", "发生了什么？（选填）"],
+ "bug_send": ["Senden", "Send", "Envoyer", "Enviar", "Invia", "Enviar", "Отправить", "发送"],
+ "bug_see": ["Was wird gesendet?", "What will be sent?", "Qu’est-ce qui est envoyé ?", "¿Qué se envía?", "Cosa viene inviato?", "O que será enviado?", "Что будет отправлено?", "会发送什么？"],
+ "bug_ok": ["Danke, dein Bericht ist angekommen.", "Thanks, your report has arrived.", "Merci, ton rapport est bien arrivé.", "Gracias, tu informe ha llegado.", "Grazie, la tua segnalazione è arrivata.", "Obrigado, seu relato chegou.", "Спасибо, твоё сообщение получено.", "谢谢，已收到你的报告。"],
+ "bug_enough": ["Mehr als fünf Berichte am Tag gehen nicht. Morgen wieder.", "Five reports a day is the limit. Try again tomorrow.", "Cinq rapports par jour maximum. Réessaie demain.", "El máximo es de cinco informes al día. Prueba mañana.", "Al massimo cinque segnalazioni al giorno. Riprova domani.", "O limite é de cinco relatos por dia. Tente amanhã.", "Не больше пяти сообщений в день. Попробуй завтра.", "每天最多五份报告，请明天再试。"]
+}

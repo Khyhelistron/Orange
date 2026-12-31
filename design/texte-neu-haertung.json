@@ -1,0 +1,30 @@
+{
+ "tg_group": [
+  "Telegram ist nicht mehr gekoppelt. In einer Gruppe könnten alle mitlesen und steuern. Kopple es neu, allein mit dem Bot.",
+  "Telegram is no longer paired. In a group everybody could read along and give orders. Pair it again, alone with the bot."
+ ],
+ "tg_old": [
+  "Das kam zu spät an und wurde nicht ausgeführt. Schick es noch einmal.",
+  "This arrived too late and was not carried out. Send it again."
+ ],
+ "tg_enough": [
+  "Zu viele Versuche. Warte fünf Minuten.",
+  "Too many attempts. Wait five minutes."
+ ],
+ "dc_here": [
+  "Hier kommen ab jetzt deine Ergebnisse und Bilder an.",
+  "Your results and pictures arrive here from now on."
+ ],
+ "dc_no_dm": [
+  "Discord stellt deine Berichte nicht zu. Erlaube in Discord Direktnachrichten von deinem Server.",
+  "Discord does not deliver your reports. Allow direct messages from your server in Discord."
+ ],
+ "tool_ask": [
+  "Orange weiß nicht, von wem dieses Programm ist:\n{path}\n\nTrotzdem benutzen?",
+  "Orange does not know who made this program:\n{path}\n\nUse it anyway?"
+ ],
+ "tool_use": [
+  "Benutzen",
+  "Use"
+ ]
+}
